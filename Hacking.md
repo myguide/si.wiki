@@ -1,5 +1,7 @@
 ### Getting Started
 
+#### NOTE: As of the current API in master branch this is out of date and will be updated in the near future
+
 Adding your own Go code to this is fairly straight forward.
 There are a few things you need to do.
 
